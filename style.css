@@ -1,0 +1,130 @@
+/* ===== RESET BÁSICO ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: #0f172a; /* fundo escuro elegante */
+    color: #e2e8f0; /* texto claro */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Remove bolinhas de TODAS as listas */
+  ul {
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+  }
+  
+  /* ===== HEADER ===== */
+  .header {
+    padding: 2rem 1rem;
+    text-align: center;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    border-bottom: 2px solid #334155;
+  }
+  
+  .profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .profile-img {
+    border-radius: 50%;
+    width: 120px;
+    border: 3px solid #38bdf8;
+    transition: transform 0.3s;
+  }
+  
+  .profile-img:hover {
+    transform: scale(1.05);
+  }
+  
+  .subtitle {
+    font-size: 1.2rem;
+    color: #94a3b8;
+  }
+  
+  /* ===== SEÇÕES ===== */
+  .section {
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+  
+  .section h2 {
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+    color: #38bdf8;
+  }
+  
+  /* ===== SKILLS ===== */
+  .stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    justify-content: center;
+  }
+  
+  .stack li {
+    background: #1e293b;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    font-weight: 500;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+    transition: background 0.3s, transform 0.2s;
+  }
+  
+  .stack li:hover {
+    background: #38bdf8;
+    color: #0f172a;
+    transform: translateY(-3px);
+  }
+  
+  /* ===== CONTATO ===== */
+  .btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.8rem 1.5rem;
+    background: #38bdf8;
+    color: #0f172a;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background 0.3s, transform 0.2s;
+  }
+  
+  .btn:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+  }
+  
+  /* ===== FOOTER ===== */
+  .footer {
+    margin-top: auto;
+    padding: 1rem;
+    text-align: center;
+    background: #1e293b;
+    color: #94a3b8;
+    font-size: 0.9rem;
+  }
+  
+  /* ===== RESPONSIVIDADE ===== */
+  @media (min-width: 768px) {
+    .profile {
+      flex-direction: row;
+      justify-content: center;
+    }
+  
+    .profile div {
+      text-align: left;
+    }
+  }
